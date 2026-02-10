@@ -18,7 +18,7 @@ def test_pass(zipfile, password):
 		zipfile.extractall(password)
 		return password
 	except Exception as ex:
-		print("An error occured "%(ex))
+		print("An error occurred "%(ex))
 		return
 
 def main():

@@ -13,7 +13,7 @@ phone_regex = re.compile(r'''(
 	(\d{3}|\(\d{3}\))?    # Non greedy approach for area code
 	(\s|-|\.)?            # hypen or a dot (Phone number format) 
 	(\d{3})               # first 3 digit
-	(\s|-|\.)?            # seperator
+	(\s|-|\.)?            # separator
 	(\d{4})               # Last 4 digit
 	)''', re.VERBOSE)
 
